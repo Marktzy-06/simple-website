@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rayman Origins World Maps</title>
+<meta name="description" content="A fan-made interactive map explorer for the worlds of Rayman Origins.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Rayman Origins</h1>
+  <p>Pick a world, walk the path, and clear every stage. Your progress is saved in this browser.</p>
+  <div class="tally" aria-live="polite"><span id="cleared">0</span> / <span id="total">0</span> stages cleared</div>
+</header>
+
+<nav id="tabs" class="tabs" aria-label="Worlds"></nav>
+
+<main>
+  <section id="world" class="world">
+    <div class="world-head">
+      <h2 id="wName"></h2>
+      <p id="wBlurb"></p>
+    </div>
+    <div id="mapWrap" class="map-wrap"></div>
+    <aside id="panel" class="panel" aria-live="polite"></aside>
+  </section>
+</main>
+
+<footer>Fan-made project. Rayman and Rayman Origins belong to Ubisoft. Maps here are original, simplified drawings.</footer>
+<script src="script.js"></script>
+</body>
+</html>
